@@ -31,20 +31,25 @@ First you'll need PHP running on your command line. To do this install it, as we
 
 For MacOS run: 
 ```shell
-brew install php@7.4
+brew install php@8.0
 brew unlink php && brew link php
-
-# Test you're on PHP 7.4
-php -v
-# Check that PHP has the correct modules loaded
-# The list should contain at the minimum mbstring, mysql, xml, and zip, more is fine
-php -m
 ```
 
 For WSL / Ubuntu run: 
 ```shell
+sudo apt install software-properties-common
+sudo add-apt-repository ppa:ondrej/php
 sudo apt update
-sudo apt install -y php7.4-cli php7.4-mbstring php7.4-xml unzip php7.4-zip php7.4-mysql 
+sudo apt install -y php8.0-cli php8.0-mbstring php8.0-xml unzip php8.0-zip php8.0-mysql 
+```
+
+Test:
+```shell
+# Test PHP is installed
+php -v
+# Check that PHP has the correct modules loaded
+# The list should contain at the minimum mbstring, mysql, xml, and zip, more is fine
+php -m
 ```
 
 ### Composer
@@ -64,7 +69,7 @@ that you use [NVM](https://github.com/nvm-sh/nvm) that way you can manage differ
 
 On either WSL, Ubuntu, MacOS, run the following commands:
 ```shell
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.37.2/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
 ## You'll probably need to restart your terminal before running the following 2 commands.
 nvm install 14
 nvm alias default 14
@@ -108,6 +113,7 @@ Lastly you'll need to install and build the front end as well.
 From the root of the project directory on you command line you can simply run: 
 ```shell
 cp .env.example .env
+
 # nb: its a helpful first step to run the following 4 commands every time you pull in new changes
 composer install
 php artisan migrate
