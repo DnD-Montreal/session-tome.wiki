@@ -122,3 +122,12 @@ yarn dev
 
 php artisan key:generate
 ```
+
+
+## Usage
+Once all the above steps have been taken, it all you need to do is start the docker container stack and visit the site in your browser by running:
+```shell
+docker compose up -d
+```
+
+And then visit https://localhost
