@@ -114,7 +114,7 @@ From the root of the project directory on you command line you can simply run:
 ```shell
 cp .env.example .env
 
-# nb: its a helpful first step to run the following 4 commands every time you pull in new changes
+# nb: it's a helpful first step to run the following 4 commands every time you pull in new changes
 composer install
 php artisan migrate
 yarn install
