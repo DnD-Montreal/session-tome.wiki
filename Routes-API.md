@@ -23,6 +23,8 @@ parameters:
 ### GET: /user/{id}
 controller function: show
 
+### GET: /user/{id}/edit
+controller function: edit
 
 ### PUT: /user/{id}
 controller function: update
@@ -54,6 +56,9 @@ parameters:
 
 ### GET: /rating/{id}
 controller function: show
+
+### GET: /rating/{id}/edit
+controller function: edit
 
 
 ### PUT: /rating/{id}
@@ -87,6 +92,9 @@ parameters:
 
 ### GET: /adventure/{id}
 controller function: show
+
+### GET: /adventure/{id}/edit
+controller function: edit
 
 
 ### PUT: /adventure/{id}
@@ -128,6 +136,9 @@ parameters:
 
 ### GET: /entry/{id}
 controller function: show
+
+### GET: /entry/{id}/edit
+controller function: edit
 
 
 ### PUT: /entry/{id}
@@ -188,6 +199,9 @@ parameters:
 ### GET: /character/{id}
 controller function: show
 
+### GET: /character/{id}/edit
+controller function: edit
+
 
 ### PUT: /character/{id}
 controller function: update
@@ -230,6 +244,9 @@ parameters:
 ### GET: /item/{id}
 controller function: show
 
+### GET: /item/{id}/edit
+controller function: edit
+
 
 ### PUT: /item/{id}
 controller function: update
@@ -268,6 +285,9 @@ parameters:
 ### GET: /trade/{id}
 controller function: show
 
+### GET: /trade/{id}/edit
+controller function: edit
+
 
 ### PUT: /trade/{id}
 controller function: update
@@ -302,6 +322,9 @@ parameters:
 
 ### GET: /event/{id}
 controller function: show
+
+### GET: /event/{id}/edit
+controller function: edit
 
 
 ### PUT: /event/{id}
@@ -338,6 +361,9 @@ parameters:
 ### GET: /session/{id}
 controller function: show
 
+### GET: /session/{id}/edit
+controller function: edit
+
 
 ### PUT: /session/{id}
 controller function: update
@@ -371,6 +397,9 @@ parameters:
 ### GET: /league/{id}
 controller function: show
 
+### GET: /league/{id}/edit
+controller function: edit
+
 
 ### PUT: /league/{id}
 controller function: update
@@ -401,6 +430,9 @@ parameters:
 ### GET: /role/{id}
 controller function: show
 
+### GET: /role/{id}/edit
+controller function: edit
+
 
 ### PUT: /role/{id}
 controller function: update
@@ -430,6 +462,9 @@ parameters:
 
 ### GET: /campaign/{id}
 controller function: show
+
+### GET: /campaign/{id}/edit
+controller function: edit
 
 
 ### PUT: /campaign/{id}
