@@ -215,8 +215,12 @@ parameters:
 - 'downtime' => ['required', 'integer']
 - 'status' => ['required', 'string']
 
-### DELETE: /character/{id}
+### DELETE: /character/{id?}
 controller function: destroy
+nb: id in the url is optional here. to do multiple characters deleting see parameters below
+
+parameters:
+- 'characters' => ['nullable', 'array']
 
 
 ## Item
