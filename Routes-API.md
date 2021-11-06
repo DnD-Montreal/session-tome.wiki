@@ -501,3 +501,10 @@ controller function: store
 
 parameters: 
 - 'logs' => file, csv format
+
+## Character Bulk Attach DM Entry
+### PUT: /attach-entry-to-character/{character_id}
+controller function: update
+
+parameters: 
+- 'dm_entry_ids' => required integer of distinct and existing entry ids
