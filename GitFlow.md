@@ -34,6 +34,7 @@ revert
 style
 test
 ```
+If you're having trouble understanding what to use when refer to [this cheatsheet](https://cheatography.com/albelop/cheat-sheets/conventional-commits/)
 
 ## Git Branch Naming Convention
 
