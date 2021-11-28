@@ -176,6 +176,10 @@ parameters:
 ### GET: /dm-entry
 controller function: index
 
+### GET: /dm-entry/create
+controller function: create
+Shows the create from for DM entries, pass prop "adventures"
+
 
 ## Character
 ### GET: /character
