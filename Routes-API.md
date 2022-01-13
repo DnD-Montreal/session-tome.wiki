@@ -52,6 +52,13 @@ parameters:
 - 'entry_id' => ['required', 'integer', 'exists:entries,id']
 - 'user_id' => ['required', 'integer', 'exists:users,id']
 - 'author_id' => ['required', 'integer', 'exists:users,id']
+- 'rating_data' => {
+  creative: bool,
+  flexible: bool,
+  friendly: bool,
+  helpful: bool,
+  prepared: bool,
+}
 
 ### GET: /rating/{id}
 controller function: show
@@ -67,6 +74,14 @@ parameters:
 - 'entry_id' => ['required', 'integer', 'exists:entries,id']
 - 'user_id' => ['required', 'integer', 'exists:users,id']
 - 'author_id' => ['required', 'integer', 'exists:users,id']
+- 'rating_data' => {
+  creative: bool,
+  flexible: bool,
+  friendly: bool,
+  helpful: bool,
+  prepared: bool,
+}
+
 
 ### DELETE: /rating/{id}
 controller function: destroy
