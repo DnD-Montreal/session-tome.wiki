@@ -525,3 +525,14 @@ controller function: update
 
 parameters: 
 - 'dm_entry_ids' => required integer of distinct and existing entry ids
+
+## Campaign Registration
+### GET: /campaign-registration/create
+controller function: create
+
+### POST: /campaign-registration
+controller function: store
+
+parameters: 
+- 'character_id' => ['sometimes','exists:characters,id']
+- 'code' => ['required', 'string']
