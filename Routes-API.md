@@ -480,6 +480,7 @@ controller function: store
 parameters: 
 - 'adventure_id' => ['required', 'integer', 'exists:adventures,id']
 - 'title' => ['required', 'string']
+- 'character_id' => ['sometimes','exists:characters,id']
 
 ### GET: /campaign/{id}
 controller function: show
