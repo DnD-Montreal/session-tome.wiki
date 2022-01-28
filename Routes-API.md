@@ -535,5 +535,5 @@ controller function: create
 controller function: store
 
 parameters: 
-- 'character_id' => ['sometimes','exists:characters,id']
+- 'character_id' => ['nullable','sometimes','exists:characters,id']
 - 'code' => ['required', 'string']
