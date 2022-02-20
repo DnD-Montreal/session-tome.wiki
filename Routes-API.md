@@ -323,6 +323,15 @@ parameters:
 ### DELETE: /trade/{id}
 controller function: destroy
 
+## Trade Fulfillment
+### POST: /trade-fulfillment/{id}
+controller function: store
+
+parameters: 
+- 'character_id' => ['required', 'integer', 'exists:characters,id'],
+- 'offered_item_id' => ['required', 'integer', 'exists:items,id'],
+}
+
 
 ## Event
 ### GET: /event
