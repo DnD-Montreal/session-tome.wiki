@@ -40,7 +40,7 @@ For WSL / Ubuntu run:
 sudo apt install software-properties-common
 sudo add-apt-repository ppa:ondrej/php
 sudo apt update
-sudo apt install -y php8.0-cli php8.0-mbstring php8.0-xml unzip php8.0-zip php8.0-mysql php8.0-curl
+sudo apt install -y php8.0-cli php8.0-mbstring php8.0-xml unzip php8.0-zip php8.0-mysql php8.0-curl php8.0-gd
 ```
 
 Test:
